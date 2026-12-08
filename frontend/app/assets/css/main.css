@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+    --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+    --color-brand: #990000;
+    --color-brand-blue: #0000a0;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+section[id]{
+    scroll-margin-top: 4rem;
+}
